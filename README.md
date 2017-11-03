@@ -13,7 +13,7 @@ OPTIONS
 
        -v, --invert-match
 	      invert the sense of matching, to select non-matching lines.
-    
+       
        -w, --word-regexp
 	     Select only those lines containing matches that form whole words. 
 
