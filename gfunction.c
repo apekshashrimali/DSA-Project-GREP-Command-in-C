@@ -58,7 +58,7 @@ void gfunction(FILE *fp, char *str,char *fname){
 		exit(0);
 	
 	if(totalOp == 0 || (totalOp==1 && hoption) || (totalOp==1 && Hoption) || (totalOp == 1 && coption) || (totalOp==2 && coption && 		hoption)  || (totalOp==2 && coption && Hoption)){
-		printf("1");
+
 		if(hoption)
 			flag = 0;
 		if(Hoption)
@@ -90,7 +90,7 @@ void gfunction(FILE *fp, char *str,char *fname){
 	}
 	else if((totalOp == 1 && ioption) ||(totalOp == 2 && ioption && coption)|| (totalOp == 2 && ioption && hoption) ||(totalOp == 2 && 		ioption && Hoption) || (totalOp ==3 && ioption && coption && (hoption || Hoption))){
 		if(fp){
-			printf("2");
+
 			if(hoption)
 				flag = 0;
 			if(Hoption)
@@ -121,7 +121,7 @@ void gfunction(FILE *fp, char *str,char *fname){
 	}
 	else if((totalOp == 1 && voption) || (totalOp == 2 && voption && coption)|| (totalOp == 2 && voption && hoption)|| (totalOp == 2 && 		voption && Hoption) || (totalOp == 3 && voption && coption && (hoption || Hoption))){
 		if(fp){
-			printf("3");
+
 			if(hoption)
 				flag = 0;
 			if(Hoption)
@@ -151,7 +151,7 @@ void gfunction(FILE *fp, char *str,char *fname){
 	}
 	else if((totalOp == 1 && moption) || (totalOp == 2 && moption && coption)|| (totalOp == 2 && moption && hoption)|| (totalOp == 2 && 		moption && Hoption)||(totalOp == 3 && moption && coption && (hoption || Hoption))){
 		if(fp){
-			printf("4");
+
 			if(hoption)
 				flag = 0;
 			if(Hoption)
@@ -184,7 +184,7 @@ void gfunction(FILE *fp, char *str,char *fname){
 	}
 	else if((totalOp == 1 && woption) ||(totalOp == 2 && woption && coption) ||(totalOp == 2 && woption && hoption)||(totalOp == 2 && 		woption && Hoption) || (totalOp == 3 && woption && coption && (hoption || Hoption))){
 		if(fp){
-			printf("5");
+
 			if(hoption)
 				flag = 0;
 			if(Hoption)
@@ -223,7 +223,7 @@ void gfunction(FILE *fp, char *str,char *fname){
 	else if((totalOp == 2 && ioption && woption) || (totalOp == 3  && ioption && woption && (coption || hoption || Hoption)) || (totalOp 		== 4&& ioption && woption && coption && (hoption || Hoption))){	
 		
 		if(fp){
-			printf("6");
+
 			if(hoption)
 				flag = 0;
 			if(Hoption)
@@ -264,7 +264,7 @@ void gfunction(FILE *fp, char *str,char *fname){
 
 	else if((totalOp == 2 && ioption && voption) || (totalOp == 3 && ioption && voption && (coption || hoption || Hoption)) || (totalOp == 		4 && ioption && voption && coption && (hoption || Hoption))){
 		if(fp){
-			printf("7");
+
 			if(hoption)
 				flag = 0;
 			if(Hoption)
@@ -296,7 +296,7 @@ void gfunction(FILE *fp, char *str,char *fname){
 	}	
 	else if((totalOp == 2 && ioption && moption) || (totalOp ==3 && ioption && moption && (coption || hoption || Hoption)) || (totalOp ==4 		&& ioption && moption && coption && (hoption || Hoption))){
 		if(fp){ 
-			printf("8");
+
 			if(hoption)
 				flag = 0;
 			if(Hoption)
@@ -335,7 +335,7 @@ void gfunction(FILE *fp, char *str,char *fname){
 
 	else if((totalOp == 2 && woption && voption) || (totalOp == 3 && woption && voption && (coption || hoption || Hoption)) || (totalOp == 		4 && woption && voption && coption && (hoption || Hoption))){
 		if(fp){
-			printf("9");
+
 			if(hoption)
 				flag = 0;
 			if(Hoption)
@@ -377,7 +377,7 @@ void gfunction(FILE *fp, char *str,char *fname){
 	else if((totalOp == 3 && woption && voption && ioption) || (totalOp == 4 && ioption && woption && voption && (coption || hoption ||	Hoption)) || (totalOp == 5 && ioption && voption && woption && coption && (hoption || Hoption))){  //????
 		
 		if(fp){
-			printf("10");
+
 			if(hoption)
 				flag = 0;
 			if(Hoption)
@@ -465,7 +465,7 @@ void gfunction(FILE *fp, char *str,char *fname){
 
 	else if((totalOp == 3 && woption && moption && ioption) || (totalOp == 4 && woption && moption && ioption && (coption || hoption || 		Hoption)) || (totalOp == 5 && woption && moption && coption && ioption && (hoption || Hoption))){
 		if(fp){
-			printf("12");
+
 			if(hoption)
 				flag = 0;
 			if(Hoption)
@@ -510,7 +510,7 @@ void gfunction(FILE *fp, char *str,char *fname){
 	}
 	else if((totalOp==2 && voption && moption) || (totalOp==3 && voption && moption && (coption || hoption || Hoption)) || (totalOp == 4 		&& voption && moption && coption && (hoption || Hoption))){
 		if(fp){
-			printf("13");
+
 			if(hoption)
 				flag = 0;
 			if(Hoption)
@@ -546,7 +546,7 @@ void gfunction(FILE *fp, char *str,char *fname){
 	}
 	else if((totalOp==3 && voption && moption && ioption) || (totalOp==4 && voption && moption && ioption && (coption || hoption || 	Hoption)) || (totalOp == 5 && voption && moption && coption && ioption && (hoption || Hoption))){
 		if(fp){
-			printf("13");
+
 			if(hoption)
 				flag = 0;
 			if(Hoption)
@@ -582,7 +582,7 @@ void gfunction(FILE *fp, char *str,char *fname){
 	}
 	else if((totalOp == 3 && woption && voption && moption) || (totalOp==4 && woption && voption && moption && (coption || hoption || 		Hoption)) || (totalOp==5 && woption && voption && moption && coption && (hoption || Hoption))){
 		if(fp){
-			printf("14");
+
 			if(hoption)
 				flag = 0;
 			if(Hoption)
@@ -626,7 +626,7 @@ void gfunction(FILE *fp, char *str,char *fname){
 	}
 	if((totalOp == 4 && ioption && woption && voption && moption) || (totalOp ==5 && ioption && woption && voption && moption && (coption 		|| hoption || Hoption)) || (totalOp == 6 && ioption && moption && woption && voption && coption && (hoption || Hoption))){
 		if(fp){
-			printf("15");
+
 			if(hoption)
 				flag = 0;
 			if(Hoption)
@@ -668,4 +668,54 @@ void gfunction(FILE *fp, char *str,char *fname){
 			fclose(fp);
 		}			
 	}
+}
+void fopt(FILE *fp1,char *file){
+	int i = 0, c = 0;	
+	char *line1 = NULL;
+	char *line2 = NULL;
+	size_t len = 0;
+    	ssize_t read;
+	FILE *fp2 = fopen(file,"r");
+	if(fp2){
+		while((read = getline(&line1, &len, fp1)) != -1){
+			while((read = getline(&line2, &len, fp2)) != -1){
+				if((totalOp == 1 && foption) || (totalOp == 2 && foption && coption)){
+					if(strstr(line2,line1)){
+						if(coption){
+							c++;
+							break;						
+						}
+						else{
+							printf(MAG "%s" RESET  , file);
+							printf(BLU ":" RESET);
+							printf(RED "%s" RESET,line2);
+							break;
+						}				
+					}
+				}
+				else if((totalOp == 2 && foption && ioption) || (totalOp ==3 && foption && ioption && coption)){
+					if(strcasestr(line2,line1)){
+						if(coption){
+							c++;
+							break;
+						}
+						else{
+							printf(MAG "%s" RESET  , file);
+							printf(BLU ":" RESET);
+							printf(RED "%s" RESET,line2);
+							break;
+						}				
+					}
+				}
+			}
+			fseek(fp2, 0, SEEK_SET);
+			
+		}	
+		if(coption)
+			printf("%d\n",c);
+		fclose(fp1);
+		fclose(fp2);
+
+	}
+
 }
