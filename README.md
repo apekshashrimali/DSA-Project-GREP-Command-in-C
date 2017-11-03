@@ -13,14 +13,9 @@ OPTIONS
 
        -v, --invert-match
 	      invert the sense of matching, to select non-matching lines.
-       -b, --byte-offset
-	     Print the byte offset within the input file before each line of output.
-
+    
        -w, --word-regexp
 	     Select only those lines containing matches that form whole words. 
-
-       -r, --recursive
-	     Read all files under each directory, recursively;
 
        -q, --quiet
 	     Do not write anything to standard output. 
