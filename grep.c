@@ -10,7 +10,7 @@ void print_usage(){
 
 int countOption(int argc,char *argv[]){
 		int opt = 0;
-		while ((opt = getopt(argc, argv, "i::H::h::v::qw::c::r::b::f::m:")) != -1) {
+		while ((opt = getopt(argc, argv, "i::H::h::v::qw::c::r::b::f:m:")) != -1) {
 					    
 				switch(opt) {
 				    case 'i':
@@ -55,11 +55,12 @@ int countOption(int argc,char *argv[]){
 					    break;
 				   case 'b':
 					    totalOp++;
+					    bflag = 1;
   					    boption++;
 					    break;
 				    case 'f':
 					    totalOp++;
-  					    roption++;
+  					    foption++;
 					    break;
 				   
 				}
@@ -100,7 +101,7 @@ int main(int argc,char *argv[]){
 			i = i + 2;
 			string = argv[i];
 		}
-		else{
+		else if(!foption){
 			i = i + 1;
 			string = argv[i];
 		}
@@ -112,6 +113,17 @@ int main(int argc,char *argv[]){
 		i = i + 1;
 		if(!(argc == i + 1))
 			flag = 1;
+		if(foption){
+			fp = fopen(argv[i],"r");
+			if(fp){
+				i++;
+				while(i < argc){
+					fopt(fp,argv[i]);	
+					i++;			
+				}
+			}
+			return;		
+		}
 		while(i<argc){
 			fileOp(argv[i], string);
 			i++;		
