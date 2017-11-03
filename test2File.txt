@@ -1,0 +1,7 @@
+This is test2File.txt
+it contains TESTdata
+dsa lab Test is on 3rdnov
+Medical test, to detect, diagnose, or monitor diseases
+Speedtest.net is a web service that provides free analysis of Internet access performance metrics
+such as connection data rate and latency. It was founded by Ookla in 2006, and is based in Seattle
+Washington.
