@@ -1,0 +1,28 @@
+#include<stdio.h>
+int ioption;
+int roption;
+int voption;
+int foption;
+int woption;
+int coption;
+int moption;
+int boption;
+int qoption;
+int Hoption;
+int hoption;
+int totalOp;
+int ignoreCase;
+int marg;
+int flag;
+int bflag;
+void maxlines(FILE *fp, char *str,int num,char *fname);
+void insensitive(FILE *fp, char *str,char *fname);
+void grep(FILE *fp, char *str,char *fname);
+void qexit();
+void setClr(char* arr, char* a);
+void printline(char *fname, char *line, char *string,int flag,FILE *fp);
+void count(FILE *fp, char *str);
+void Vgrep(FILE *fp, char *str,char *fname);
+void rGrep(char *str);
+void wGrep(FILE *fp, char *str,char *fname);
+void gfunction(FILE *fp, char *str,char *fname);
