@@ -1,0 +1,51 @@
+./trial "test" test1File.txt
+./trial  "test" test1File.txt test2File.txt
+./trial -i "test" test1File.txt
+./trial -w "test" test1File.txt
+./trial -v "test" test1File.txt
+./trial -c "test" test1File.txt
+./trial -h "test" test1File.txt test2File.txt
+./trial -H "test" test1File.txt
+./trial -m 1 "test" test1File.txt
+./trial -q "test" test1File.txt
+./trial -c -h "test" test1File.txt test2File.txt
+ ./trial -c -H "test" test1File.txt 
+./trial -i -w  "test" test1File.txt
+./trial -i -w -h "TEST" test1File.txt  test2File.txt
+./trial -i -w -H -c "test" test1File.txt
+./trial -i -w -c "test" test1File.txt
+./trial -i -c -h "TEST" test1File.txt
+./trial -m 2 -c -H "test" test1File.txt
+./trial -m 2 -c "test" test1File.txt
+./trial -w -c -h  "test" test1Fie.txt test2File.txt
+./trial -w -c   "test" test1Fie.txt test2File.txt
+./trial -v -c -H "test" test1File.txt
+./trial -v -c "test" test1File.txt
+./trial -i -v -c -H "test" test1File.txt
+./trial -i -v -H "test" test1File.txt
+./trial -i -v -c "TEST" test1File.txt
+./trial -i -v "test" test1File.txt
+./trial -i -m 2 -c -h "test" test1File.txt
+./trial -i -m 2 -c -H "test" test1File.txt
+./trial -i -m 2 "TesT" test1File.txt
+./trial -i -m 2 -c "test" test1File.txt
+./trial -i -h "TEST" test1File.txt
+./trial -i -H "TEST" test1File.txt
+./trial -w -v -c  -H "test" test1File.txt
+./trial -w -v -H "test" test1File.txt
+./trial -w -c -H "test" test1File.txt
+./trial -i -w -v -c -h "TEST" test1File.txt
+./trial -w -m 1 -c  -H "test" test1File.txt
+./trial -w -m -H "test" test1File.txt
+./trial -i -w -m 1 -c -H "TEST" test1File.txt
+./trial -i -w -m 1 "TEST" test1File.txt
+./trial -v -m 2 -c -h "test" test1File.txt
+./trial -v -m 2 -H "test" test1File.txt
+./trial -v -m 2 "test" test1File.txt
+./trial -m 2 -i -v -c -h "TEST" test1File.txt
+./trial -m 2 -i -v  "TEST" test1File.txt
+./trial -m 2 -i -v -c -H "TEST" test1File.txt
+./trial -w -m 1 -v -c  -H "test" test1File.txt
+./trial -w -m 1 -v -H "test" test1File.txt
+./trial -w -m 1 -v -h "test" test1File.txt
+./trial -i -w -v -m 1 "test" test1File.txt
