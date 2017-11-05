@@ -96,11 +96,6 @@ int main(int argc,char *argv[]){
 			i = i + 1;
 			string = argv[i];
 		}
-		if(roption){
-			flag = 1;
-			//rGrep(string);
-			return;
-		}
 		i = i + 1;
 		if(!(argc == i + 1))
 			flag = 1;
