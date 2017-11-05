@@ -7,7 +7,7 @@
 #define BLU   "\x1B[34m"
 #define MAG   "\x1B[35m"
 #define GRN   "\x1B[32m"
-void setClr(char* arr, char* a){	
+void colorPrint(char* arr, char* a){	// takes each character of input string and prints it in colour	
 	int j;
 	char temp[100];
 	for(j=0;arr[j]!='\0';j++)
@@ -44,7 +44,7 @@ void printline(char *fname, char *line, char *string,int flag,FILE *fp){
 		printf(GRN "%ld" RESET  , ftell(fp));
 		printf(BLU ":" RESET);
 	}
-	setClr(line,string);
+	colorPrint(line,string);
 
 }
 void gfunction(FILE *fp, char *str,char *fname){
@@ -72,7 +72,7 @@ void gfunction(FILE *fp, char *str,char *fname){
 						printline(fname,line,str,flag,fp);
 					}
 			}
-			if(coption){
+			if(coption){	//to print filenames in color when coption is used
 				if (flag == 0)
 					printf("%d\n",c);
 				else if(flag != 0){
@@ -382,6 +382,7 @@ void gfunction(FILE *fp, char *str,char *fname){
 				flag = 0;
 			if(Hoption)
 				flag = 1;
+			out4:
 			while ((read = getline(&line, &len, fp)) != -1){
 				strcpy(cline,line);
 				token = strtok(cline," \n");			
@@ -389,11 +390,11 @@ void gfunction(FILE *fp, char *str,char *fname){
 						if(strcasecmp(token,str)){
 							if(coption){
 								c++;
-								break;
+								goto out4;
 							}
 							else{
 								printline(fname,line,str,flag,fp);
-								break;
+								goto out4;
 							}
 						}
 					        token = strtok(NULL," \n");
