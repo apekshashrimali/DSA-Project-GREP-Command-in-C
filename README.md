@@ -14,7 +14,7 @@ Combined Options
 
 How project is developed -
 	I have used the if else part to combine the options in a single function "gfunction". Also i have used the flags to mark and identify which options are combined. For the -f option i have designed the different function as it takes two files as input without taking the string as input.
-	As some options take different number of options so that calculation is done in main part of grep.c file. 
+	As some options take different number of inputs so that calculation is done in main part of grep.c file. 
 	Functions :-
 		1) int countOption(int argc,char *argv[]) 
 			(In grep.c file)count the total number of options entered and set the flags for each option.
