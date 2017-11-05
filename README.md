@@ -1,6 +1,5 @@
-
 Title of the project - Grep Command
-Your name - Apeksha Mahesh Shrimali
+Name - Apeksha Mahesh Shrimali
 MIS ID - 141703011
  
 Syntax:-
