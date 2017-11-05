@@ -18,3 +18,4 @@ int bflag;
 void colorPrint(char* arr, char* a);
 void printline(char *fname, char *line, char *string,int flag,FILE *fp);
 void gfunction(FILE *fp, char *str,char *fname);
+void fopt(FILE *fp1,char *file);
