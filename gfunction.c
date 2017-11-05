@@ -8,14 +8,14 @@
 #define MAG   "\x1B[35m"
 #define GRN   "\x1B[32m"
 void colorPrint(char* arr, char* a){	// takes each character of input string and prints it in colour	
-	int j;
-	char temp[100];
-	for(j=0;arr[j]!='\0';j++)
+	int j = 0;
+	char t[100];
+	while(arr[j]!='\0')
 	{
-		char * p=&arr[j];
+		char * p=&arr[j];	//contains that part of line which is not being tested
 		int len=strlen(a);
-		strncpy(temp,p,len);
-		if(!strcmp(temp,a))
+		strncpy(t,p,len);
+		if(!strcmp(t,a))	//if matches 
 		{
 			while(len>0)
 			{
@@ -26,7 +26,8 @@ void colorPrint(char* arr, char* a){	// takes each character of input string and
 			j--;
 		}
 		else
-			printf("%c", arr[j]); 
+			printf("%c", arr[j]); //if string of line does not match with given string then print as it is. 
+		j++; // j indexed to next character.
 	}
 }
 
