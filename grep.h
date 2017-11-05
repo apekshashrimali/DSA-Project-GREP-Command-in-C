@@ -19,7 +19,7 @@ void maxlines(FILE *fp, char *str,int num,char *fname);
 void insensitive(FILE *fp, char *str,char *fname);
 void grep(FILE *fp, char *str,char *fname);
 void qexit();
-void setClr(char* arr, char* a);
+void colorPrint(char* arr, char* a);
 void printline(char *fname, char *line, char *string,int flag,FILE *fp);
 void count(FILE *fp, char *str);
 void Vgrep(FILE *fp, char *str,char *fname);
