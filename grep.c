@@ -49,15 +49,6 @@ int countOption(int argc,char *argv[]){
 					    totalOp++;
   					    coption++;
 					    break;
-				   case 'r':
-					    totalOp++;
-  					    roption++;
-					    break;
-				   case 'b':
-					    totalOp++;
-					    bflag = 1;
-  					    boption++;
-					    break;
 				    case 'f':
 					    totalOp++;
   					    foption++;
@@ -97,7 +88,7 @@ int main(int argc,char *argv[]){
 		print_usage();
 	else{
 		i = countOption(argc,argv);
-		if(moption){
+		if(moption){	//since moption accepts one more argument
 			i = i + 2;
 			string = argv[i];
 		}
